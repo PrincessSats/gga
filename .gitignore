@@ -1,0 +1,9 @@
+assets/
+gga/
+kaggle_evaluation/
+kit/
+*.zip
+trace/
+*.gif
+__pycache__/
+.DS_Store
