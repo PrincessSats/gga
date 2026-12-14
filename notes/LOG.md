@@ -22,7 +22,19 @@
 
 \- Per-game value = best / final. Evidence: file, line.
 
+-`Per-game value = BEST (raw_best), normalized (v - idle_floor)/(ref - floor), clamped 0..1. Evidence: gga/[scoring.py](http://scoring.py), summarize_run + normalize.` 
 
+4 samples ids `asteroid_capitalist`, `blarglike`, `cavebots`, `off_line`
 
  \## Weekly notes -
+
+v0. copied notebook "429+', got 0.358
+
+v0 - blind submission - 0.111
+
+
+
+Dec 12
+
+Added blind and checks to dipatch.py
 
